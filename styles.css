@@ -1,0 +1,93 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-size: 18px;
+  font-style: normal;
+}
+
+.row {
+  width: 75%;
+  margin: auto;
+}
+
+.header-menu {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+nav {
+  margin: 15px 0;
+}
+
+nav .logo {
+  float: left;
+  margin-left: 25px;
+  width: 20%;
+  text-align: center;
+}
+
+nav .logo img {
+  width: 90px;
+  height: auto;
+  object-fit: cover;
+}
+
+nav .menu-icon {
+  width: 80%;
+  float: left;
+}
+
+nav ul {
+  list-style: none;
+  text-align: center;
+}
+
+nav ul li {
+  display: inline-block;
+  margin-left: 20px;
+}
+
+nav ul li a:link,
+nav ul li a:visited {
+  color: #63737B;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 600;
+  padding: 8px 0px;
+  border-bottom: 2px solid transparent;
+  transition: border-bottom 0.4s ease-in;
+}
+
+nav ul li a:hover,
+nav ul li a:active {
+  border-bottom: 2px solid #63737B;
+}
+
+nav .username-icon {
+  float: right;
+  padding: 20px;
+  background-color: #E9F7FF;
+  color: #02ABFF;
+  font-size: 14px;
+  border-radius: 15px;
+  width: 20%;
+  text-align: center;
+}
+
+.hero-section {
+  flex: 1;
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  margin-top: 5em;
+}
+
+.hero-section-container {
+  width: 50%;
+}
